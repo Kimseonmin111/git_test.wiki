@@ -28,6 +28,6 @@ Welcome to the git_test wiki!
    * 용어2-1
 
 #문서 링크
-[TEST1](https://github.com)
-[테스트 링크](http://www.naver.com)
-[미생성된 문서](https://gitbub.com/Kimseonmin111/git_test/wiki/위키생성)
+[[TEST1]](https://github.com)
+[[테스트 링크]](http://www.naver.com)
+[[미생성된 문서]](https://gitbub.com/Kimseonmin111/git_test/wiki/위키생성)
